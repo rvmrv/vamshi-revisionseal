@@ -27,3 +27,7 @@ Includes a public digest, not proof that work was delivered. Roles are simulated
 ## Practical walkthrough
 
 Submit a milestone, try self-approval and request changes. Edit the notes, resubmit and approve. The reviewer must match both the revision number and the exact content fingerprint. Final approval locks that version. Export the event log as JSON before resetting the session.
+
+## Continuous checks
+
+[Verification runs](https://github.com/rvmrv/vamshi-revisionseal/actions/workflows/verify.yml) test this repository on changes and check the public deployment daily.
