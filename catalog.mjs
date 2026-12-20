@@ -1,0 +1,1 @@
+export const catalog=[["release-log","ReleaseLog","Milestone approval","Submit a revision, test a blocked self-approval and sign off on the exact version.","Includes a public digest, not proof that work was delivered."]];
